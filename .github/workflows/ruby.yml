@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up Ruby
     # Floating major-version tag (not a pinned SHA): the runner images this
     # action recognizes change over time, and an old pinned commit stops
